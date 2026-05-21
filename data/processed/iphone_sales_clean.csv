@@ -1,0 +1,101 @@
+﻿order_id,customer_name,country,iphone_model,storage,color,quantity,price,total_revenue,sale_date,year,month,month_name,quarter,year_month,payment_method
+1024,Customer_24,UK,iPhone 15,256GB,White,4,817,3268,2025-01-01,2025,1,January,1,2025-01,Cash
+1035,Customer_35,Canada,iPhone 14 Pro,128GB,White,5,1793,8965,2025-01-02,2025,1,January,1,2025-01,Cash
+1087,Customer_87,Canada,iPhone 15,128GB,White,1,1903,1903,2025-01-02,2025,1,January,1,2025-01,PayPal
+1056,Customer_56,USA,iPhone 15,512GB,Black,5,1250,6250,2025-01-02,2025,1,January,1,2025-01,Debit Card
+1065,Customer_65,Canada,iPhone 14,256GB,White,3,1706,5118,2025-01-04,2025,1,January,1,2025-01,Debit Card
+1095,Customer_95,Canada,iPhone 13,128GB,White,4,1388,5552,2025-01-06,2025,1,January,1,2025-01,Credit Card
+1098,Customer_98,UK,iPhone 15 Pro Max,512GB,White,4,1125,4500,2025-01-08,2025,1,January,1,2025-01,Debit Card
+1071,Customer_71,UK,iPhone 12,512GB,Purple,2,1977,3954,2025-01-10,2025,1,January,1,2025-01,Cash
+1075,Customer_75,Germany,iPhone 14,512GB,Blue,4,1547,6188,2025-01-10,2025,1,January,1,2025-01,Cash
+1047,Customer_47,USA,iPhone 12,256GB,White,5,1120,5600,2025-01-11,2025,1,January,1,2025-01,PayPal
+1089,Customer_89,USA,iPhone 13,256GB,White,3,1249,3747,2025-01-12,2025,1,January,1,2025-01,Debit Card
+1050,Customer_50,Canada,iPhone 14 Pro,128GB,Blue,1,733,733,2025-01-12,2025,1,January,1,2025-01,Cash
+1046,Customer_46,Germany,iPhone 15 Pro Max,512GB,Blue,1,1094,1094,2025-01-12,2025,1,January,1,2025-01,PayPal
+1060,Customer_60,Germany,iPhone 14 Pro,512GB,Blue,5,1714,8570,2025-01-12,2025,1,January,1,2025-01,Credit Card
+1044,Customer_44,USA,iPhone 13,256GB,White,4,1779,7116,2025-01-12,2025,1,January,1,2025-01,Debit Card
+1070,Customer_70,Canada,iPhone 14 Pro,512GB,Blue,4,1829,7316,2025-01-13,2025,1,January,1,2025-01,Credit Card
+1078,Customer_78,Pakistan,iPhone 13,128GB,Purple,4,1464,5856,2025-01-15,2025,1,January,1,2025-01,Cash
+1014,Customer_14,USA,iPhone 12,512GB,Black,3,1743,5229,2025-01-17,2025,1,January,1,2025-01,Credit Card
+1030,Customer_30,Canada,iPhone 14,512GB,Blue,5,1673,8365,2025-01-19,2025,1,January,1,2025-01,Debit Card
+1027,Customer_27,USA,iPhone 13,256GB,White,5,1060,5300,2025-01-19,2025,1,January,1,2025-01,Cash
+1093,Customer_93,UK,iPhone 12,256GB,Black,3,1971,5913,2025-01-20,2025,1,January,1,2025-01,Credit Card
+1042,Customer_42,UK,iPhone 15,256GB,Black,4,720,2880,2025-01-20,2025,1,January,1,2025-01,Debit Card
+1051,Customer_51,UK,iPhone 15 Pro Max,256GB,Blue,5,1113,5565,2025-01-22,2025,1,January,1,2025-01,Credit Card
+1025,Customer_25,UK,iPhone 15 Pro Max,128GB,Purple,5,1571,7855,2025-01-23,2025,1,January,1,2025-01,Debit Card
+1039,Customer_39,Canada,iPhone 15 Pro Max,256GB,Red,1,1218,1218,2025-01-25,2025,1,January,1,2025-01,Credit Card
+1069,Customer_69,Germany,iPhone 14 Pro,128GB,White,3,796,2388,2025-01-25,2025,1,January,1,2025-01,PayPal
+1003,Customer_3,Canada,iPhone 15 Pro Max,512GB,Black,5,876,4380,2025-01-25,2025,1,January,1,2025-01,Credit Card
+1015,Customer_15,UAE,iPhone 14 Pro,256GB,Blue,1,1544,1544,2025-01-27,2025,1,January,1,2025-01,Credit Card
+1064,Customer_64,UK,iPhone 15 Pro Max,512GB,Red,2,1991,3982,2025-01-28,2025,1,January,1,2025-01,Cash
+1073,Customer_73,USA,iPhone 14 Pro,128GB,Red,2,1629,3258,2025-01-28,2025,1,January,1,2025-01,Cash
+1011,Customer_11,UK,iPhone 15 Pro Max,256GB,White,5,1857,9285,2025-01-28,2025,1,January,1,2025-01,PayPal
+1028,Customer_28,UK,iPhone 13,128GB,Blue,4,1879,7516,2025-01-30,2025,1,January,1,2025-01,Credit Card
+1005,Customer_5,USA,iPhone 15,128GB,Blue,3,1092,3276,2025-02-01,2025,2,February,1,2025-02,Debit Card
+1099,Customer_99,Germany,iPhone 15 Pro Max,512GB,Purple,5,1540,7700,2025-02-04,2025,2,February,1,2025-02,Debit Card
+1088,Customer_88,UK,iPhone 15 Pro Max,512GB,Purple,5,718,3590,2025-02-04,2025,2,February,1,2025-02,Cash
+1033,Customer_33,Canada,iPhone 14,128GB,Blue,5,1646,8230,2025-02-05,2025,2,February,1,2025-02,PayPal
+1072,Customer_72,UAE,iPhone 12,128GB,Red,5,1964,9820,2025-02-06,2025,2,February,1,2025-02,Debit Card
+1097,Customer_97,UK,iPhone 15 Pro Max,512GB,White,3,1671,5013,2025-02-08,2025,2,February,1,2025-02,Credit Card
+1092,Customer_92,UAE,iPhone 15 Pro Max,256GB,White,3,1361,4083,2025-02-10,2025,2,February,1,2025-02,Credit Card
+1079,Customer_79,USA,iPhone 15,128GB,Purple,3,1790,5370,2025-02-12,2025,2,February,1,2025-02,Credit Card
+1007,Customer_7,Germany,iPhone 14 Pro,512GB,Blue,1,1798,1798,2025-02-13,2025,2,February,1,2025-02,Debit Card
+1006,Customer_6,UAE,iPhone 14 Pro,256GB,Red,5,1939,9695,2025-02-15,2025,2,February,1,2025-02,Debit Card
+1090,Customer_90,USA,iPhone 12,256GB,White,3,887,2661,2025-02-17,2025,2,February,1,2025-02,Debit Card
+1013,Customer_13,Germany,iPhone 12,512GB,Blue,3,1868,5604,2025-02-18,2025,2,February,1,2025-02,PayPal
+1061,Customer_61,UAE,iPhone 15,512GB,Black,5,1519,7595,2025-02-21,2025,2,February,1,2025-02,Debit Card
+1063,Customer_63,Canada,iPhone 15 Pro Max,128GB,White,5,1644,8220,2025-02-21,2025,2,February,1,2025-02,Credit Card
+1080,Customer_80,USA,iPhone 15,512GB,Purple,4,1819,7276,2025-02-24,2025,2,February,1,2025-02,Debit Card
+1010,Customer_10,Pakistan,iPhone 14 Pro,128GB,Red,5,1670,8350,2025-02-25,2025,2,February,1,2025-02,Debit Card
+1077,Customer_77,UAE,iPhone 14 Pro,512GB,Blue,2,1477,2954,2025-02-27,2025,2,February,1,2025-02,PayPal
+1053,Customer_53,USA,iPhone 14 Pro,128GB,Black,1,1959,1959,2025-02-27,2025,2,February,1,2025-02,PayPal
+1081,Customer_81,Pakistan,iPhone 13,256GB,Purple,5,1579,7895,2025-03-05,2025,3,March,1,2025-03,Credit Card
+1002,Customer_2,Canada,iPhone 12,256GB,Blue,1,998,998,2025-03-05,2025,3,March,1,2025-03,PayPal
+1009,Customer_9,UAE,iPhone 12,512GB,Purple,2,1381,2762,2025-03-06,2025,3,March,1,2025-03,Debit Card
+1083,Customer_83,UK,iPhone 14 Pro,128GB,White,3,1165,3495,2025-03-08,2025,3,March,1,2025-03,Cash
+1032,Customer_32,USA,iPhone 15 Pro Max,128GB,Blue,5,1550,7750,2025-03-09,2025,3,March,1,2025-03,PayPal
+1096,Customer_96,UAE,iPhone 14 Pro,256GB,Blue,1,1743,1743,2025-03-09,2025,3,March,1,2025-03,Credit Card
+1021,Customer_21,Pakistan,iPhone 15,256GB,Red,3,742,2226,2025-03-12,2025,3,March,1,2025-03,Cash
+1052,Customer_52,Pakistan,iPhone 14,512GB,Blue,5,764,3820,2025-03-12,2025,3,March,1,2025-03,Debit Card
+1019,Customer_19,UAE,iPhone 13,128GB,Purple,1,1010,1010,2025-03-15,2025,3,March,1,2025-03,Debit Card
+1034,Customer_34,USA,iPhone 14 Pro,128GB,Red,4,1559,6236,2025-03-17,2025,3,March,1,2025-03,Debit Card
+1091,Customer_91,UAE,iPhone 15,256GB,Red,5,1357,6785,2025-03-22,2025,3,March,1,2025-03,PayPal
+1084,Customer_84,Germany,iPhone 13,256GB,Red,5,1229,6145,2025-03-22,2025,3,March,1,2025-03,Cash
+1043,Customer_43,UAE,iPhone 15,128GB,Red,2,1238,2476,2025-03-22,2025,3,March,1,2025-03,Credit Card
+1022,Customer_22,Pakistan,iPhone 15,128GB,Black,4,1627,6508,2025-03-22,2025,3,March,1,2025-03,PayPal
+1094,Customer_94,USA,iPhone 15 Pro Max,512GB,White,1,1622,1622,2025-03-22,2025,3,March,1,2025-03,Credit Card
+1004,Customer_4,USA,iPhone 15 Pro Max,512GB,Black,2,1290,2580,2025-03-24,2025,3,March,1,2025-03,Debit Card
+1012,Customer_12,USA,iPhone 14,128GB,Black,3,1572,4716,2025-03-25,2025,3,March,1,2025-03,Cash
+1031,Customer_31,UAE,iPhone 13,256GB,Purple,5,1135,5675,2025-03-26,2025,3,March,1,2025-03,Debit Card
+1049,Customer_49,Canada,iPhone 14,128GB,Black,1,1199,1199,2025-03-27,2025,3,March,1,2025-03,Debit Card
+1020,Customer_20,UAE,iPhone 15,256GB,Purple,3,1588,4764,2025-03-27,2025,3,March,1,2025-03,Debit Card
+1041,Customer_41,UK,iPhone 15,128GB,Black,3,1633,4899,2025-03-27,2025,3,March,1,2025-03,Credit Card
+1026,Customer_26,UAE,iPhone 14,128GB,Red,3,1302,3906,2025-03-27,2025,3,March,1,2025-03,Debit Card
+1082,Customer_82,UK,iPhone 15 Pro Max,256GB,Blue,1,756,756,2025-03-28,2025,3,March,1,2025-03,Debit Card
+1100,Customer_100,UK,iPhone 15,512GB,Blue,3,1549,4647,2025-03-28,2025,3,March,1,2025-03,Debit Card
+1048,Customer_48,USA,iPhone 14,256GB,Black,5,1786,8930,2025-03-28,2025,3,March,1,2025-03,Cash
+1066,Customer_66,USA,iPhone 14,256GB,White,1,1884,1884,2025-03-28,2025,3,March,1,2025-03,Debit Card
+1008,Customer_8,UK,iPhone 15 Pro Max,128GB,Purple,3,1808,5424,2025-03-30,2025,3,March,1,2025-03,Debit Card
+1029,Customer_29,Canada,iPhone 14 Pro,256GB,Red,3,1963,5889,2025-03-30,2025,3,March,1,2025-03,Debit Card
+1036,Customer_36,USA,iPhone 12,512GB,Blue,5,1030,5150,2025-04-02,2025,4,April,2,2025-04,Credit Card
+1016,Customer_16,UAE,iPhone 12,128GB,Blue,4,1819,7276,2025-04-04,2025,4,April,2,2025-04,Debit Card
+1018,Customer_18,Canada,iPhone 14 Pro,256GB,Red,2,1003,2006,2025-04-04,2025,4,April,2,2025-04,PayPal
+1068,Customer_68,Pakistan,iPhone 15 Pro Max,128GB,Black,2,788,1576,2025-04-05,2025,4,April,2,2025-04,Credit Card
+1062,Customer_62,Canada,iPhone 13,512GB,Purple,4,1769,7076,2025-04-05,2025,4,April,2,2025-04,PayPal
+1086,Customer_86,Germany,iPhone 12,256GB,Black,2,950,1900,2025-04-08,2025,4,April,2,2025-04,Cash
+1037,Customer_37,Canada,iPhone 14 Pro,128GB,Red,2,1921,3842,2025-04-09,2025,4,April,2,2025-04,Credit Card
+1055,Customer_55,Pakistan,iPhone 14 Pro,128GB,Blue,2,899,1798,2025-04-10,2025,4,April,2,2025-04,PayPal
+1058,Customer_58,UK,iPhone 15 Pro Max,256GB,Purple,5,1752,8760,2025-04-11,2025,4,April,2,2025-04,Debit Card
+1076,Customer_76,UK,iPhone 14 Pro,256GB,Red,5,1923,9615,2025-04-12,2025,4,April,2,2025-04,Cash
+1085,Customer_85,UK,iPhone 12,256GB,White,4,1656,6624,2025-04-12,2025,4,April,2,2025-04,Cash
+1059,Customer_59,Pakistan,iPhone 14 Pro,512GB,Red,4,1909,7636,2025-04-13,2025,4,April,2,2025-04,Debit Card
+1038,Customer_38,UAE,iPhone 14 Pro,128GB,Purple,1,1674,1674,2025-04-17,2025,4,April,2,2025-04,Credit Card
+1045,Customer_45,UK,iPhone 13,256GB,Purple,5,1667,8335,2025-04-18,2025,4,April,2,2025-04,Debit Card
+1023,Customer_23,USA,iPhone 15,128GB,Red,5,1964,9820,2025-04-19,2025,4,April,2,2025-04,Cash
+1067,Customer_67,Canada,iPhone 14 Pro,128GB,Blue,3,1027,3081,2025-04-22,2025,4,April,2,2025-04,Debit Card
+1054,Customer_54,UK,iPhone 14,256GB,White,1,1829,1829,2025-04-24,2025,4,April,2,2025-04,Credit Card
+1074,Customer_74,Germany,iPhone 15 Pro Max,256GB,White,1,1987,1987,2025-04-25,2025,4,April,2,2025-04,PayPal
+1017,Customer_17,Germany,iPhone 13,512GB,Red,5,1992,9960,2025-04-28,2025,4,April,2,2025-04,PayPal
+1040,Customer_40,UAE,iPhone 15 Pro Max,256GB,Purple,4,1034,4136,2025-05-01,2025,5,May,2,2025-05,Credit Card
+1057,Customer_57,Pakistan,iPhone 14 Pro,256GB,Blue,1,945,945,2025-05-01,2025,5,May,2,2025-05,Debit Card
+1001,Customer_1,USA,iPhone 13,256GB,Purple,5,1817,9085,2025-05-01,2025,5,May,2,2025-05,Debit Card

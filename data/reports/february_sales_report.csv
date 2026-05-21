@@ -1,0 +1,19 @@
+﻿order_id,customer_name,country,iphone_model,storage,color,quantity,price,total_revenue,sale_date,year,month,month_name,quarter,year_month,payment_method
+1005,Customer_5,USA,iPhone 15,128GB,Blue,3,1092,3276,2025-02-01,2025,2,February,1,2025-02,Debit Card
+1099,Customer_99,Germany,iPhone 15 Pro Max,512GB,Purple,5,1540,7700,2025-02-04,2025,2,February,1,2025-02,Debit Card
+1088,Customer_88,UK,iPhone 15 Pro Max,512GB,Purple,5,718,3590,2025-02-04,2025,2,February,1,2025-02,Cash
+1033,Customer_33,Canada,iPhone 14,128GB,Blue,5,1646,8230,2025-02-05,2025,2,February,1,2025-02,PayPal
+1072,Customer_72,UAE,iPhone 12,128GB,Red,5,1964,9820,2025-02-06,2025,2,February,1,2025-02,Debit Card
+1097,Customer_97,UK,iPhone 15 Pro Max,512GB,White,3,1671,5013,2025-02-08,2025,2,February,1,2025-02,Credit Card
+1092,Customer_92,UAE,iPhone 15 Pro Max,256GB,White,3,1361,4083,2025-02-10,2025,2,February,1,2025-02,Credit Card
+1079,Customer_79,USA,iPhone 15,128GB,Purple,3,1790,5370,2025-02-12,2025,2,February,1,2025-02,Credit Card
+1007,Customer_7,Germany,iPhone 14 Pro,512GB,Blue,1,1798,1798,2025-02-13,2025,2,February,1,2025-02,Debit Card
+1006,Customer_6,UAE,iPhone 14 Pro,256GB,Red,5,1939,9695,2025-02-15,2025,2,February,1,2025-02,Debit Card
+1090,Customer_90,USA,iPhone 12,256GB,White,3,887,2661,2025-02-17,2025,2,February,1,2025-02,Debit Card
+1013,Customer_13,Germany,iPhone 12,512GB,Blue,3,1868,5604,2025-02-18,2025,2,February,1,2025-02,PayPal
+1061,Customer_61,UAE,iPhone 15,512GB,Black,5,1519,7595,2025-02-21,2025,2,February,1,2025-02,Debit Card
+1063,Customer_63,Canada,iPhone 15 Pro Max,128GB,White,5,1644,8220,2025-02-21,2025,2,February,1,2025-02,Credit Card
+1080,Customer_80,USA,iPhone 15,512GB,Purple,4,1819,7276,2025-02-24,2025,2,February,1,2025-02,Debit Card
+1010,Customer_10,Pakistan,iPhone 14 Pro,128GB,Red,5,1670,8350,2025-02-25,2025,2,February,1,2025-02,Debit Card
+1077,Customer_77,UAE,iPhone 14 Pro,512GB,Blue,2,1477,2954,2025-02-27,2025,2,February,1,2025-02,PayPal
+1053,Customer_53,USA,iPhone 14 Pro,128GB,Black,1,1959,1959,2025-02-27,2025,2,February,1,2025-02,PayPal
